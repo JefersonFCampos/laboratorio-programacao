@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados</title>
+</head>
+<body>
+    <h1>Dados</h1>
+    <label for="nome">Nome: </label>
+        <input type="text" id="nome" name="nome">
+        <br><br>
+        <label for="cidade">Cidade: </label>
+        <input type="text" id="cidade" name="cidade">
+        <br><br>
+
+    <script>
+        //Recupera os valores armazenados em localStorage
+        let nome = localStorage.getItem("nome");
+        let cidade = localStorage.getItem("cidade"); 
+
+        //Exibe os valores armazenados em localStorage
+        document.getElementById("nome").value = nome;       
+        document.getElementById("cidade").value = cidade;
+    </script>
+</body>
+</html>

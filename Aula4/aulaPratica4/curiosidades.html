@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+
+        .container{
+            display: grid;
+        }
+
+        header{
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #506e6a;
+        }
+
+        .menu{
+            grid-column-start: 6;
+            grid-column-end: 12;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .imagem_leo{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+
+        .principal{
+            grid-column-start: 4;
+            grid-column-end: 12;
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: justify;
+        }
+
+        footer{
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #506e6a;
+            color: white;
+        }
+
+        ul{
+            list-style-type: none;
+            color: #506e6a;
+        }
+
+        a, a:link{
+            text-decoration: none;
+            padding: 8px 16px;
+            border: solid #506e6a 1px;
+        }
+
+        li{
+            float: left;
+        }
+
+        a:hover{
+            background-color: #506e6a;
+            color: white;
+        }
+
+        @media only screen and (max-width: 767px) {
+            .wrapper{
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+            .imagem_leo{
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+            .principal{
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header class="container">
+        <h1 style="color: white; text-align: center;">Biografia Leonardo da Vinci</h1>
+        <br>
+    </header>
+
+    <nav class="container menu">
+        <ul>
+            <li><a href="index.html">Biografia</a></li>
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="curiosidades.html">Curiosidades</a></li>
+        </ul>
+    </nav>
+
+    <div class="container wrapper">
+        <aside class="imagem_leo">
+            <img src="bolha.png" width="250px">
+            <div class="infos">
+                <p><strong>Ocupação</strong> Pintor italiano</p>
+                <p>
+                    <strong>Data de Nascimento</strong>
+                    15/04/1452
+                </p>
+                <p><strong>Data da Morte</strong>02/05/1519 (aos 67 anos)</p>
+            </div>
+        </aside>
+
+        <section class="principal">
+            <h1>
+                Leonardo da Vinci - Curiosidade
+            </h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur, non rerum recusandae laboriosam labore vitae. Voluptas harum sit ipsa repellendus, ad laboriosam nam quae debitis corporis, nisi id a. Esse. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus repellat quod harum quibusdam consectetur velit blanditiis. Distinctio enim, voluptatum eligendi dolorum voluptates, est nam quasi autem tempora, necessitatibus in explicabo.</p>
+
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae earum recusandae eius. Dolor neque voluptate iste blanditiis. Possimus exercitationem cupiditate repudiandae id suscipit dolorum veniam magnam, nam ducimus architecto saepe? Lorem ipsum dolor sit amet consectetur adipisicing elit. Est, animi dolorem. Unde voluptates nam veniam nulla fuga, mollitia nobis, molestiae ab doloribus, architecto optio voluptatibus! Possimus incidunt quidem ab vitae.</p>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Et, fugiat eum quas harum omnis in eius quisquam voluptas? Mollitia laborum ut obcaecati voluptate assumenda numquam impedit dolores dolor culpa nisi!</p>
+
+        </section>
+
+    </div>    
+
+    <footer class="container">
+        <h1>Desenvolvido para fins educacionais</h1>
+    </footer>
+</body>
+</html>
